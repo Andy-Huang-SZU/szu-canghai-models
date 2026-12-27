@@ -1,6 +1,6 @@
 # 深圳大学 · 沧海校区三维模型
 
-**V44**　[下载整校模型](https://github.com/Andy-Huang-SZU/szu-canghai-models/releases)　·　[浏览 50 个分组](COMPONENTS.md)　·　[许可与署名](LICENSE.md)　·　[支持复刻](SUPPORT.md)
+**V44**　[下载整校模型](https://github.com/Andy-Huang-SZU/szu-canghai-models/releases)　·　[浏览 50 个分组](COMPONENTS.md)　·　[许可与署名](LICENSE.md)　·　[请我喝杯咖啡](#请我喝杯咖啡)
 
 ![深圳大学沧海校区全景，建筑、二层连廊和林荫路](preview/campus.jpg)
 
@@ -61,4 +61,13 @@
 
 如果发现哪段连廊没接上，欢迎在 [Issues](https://github.com/Andy-Huang-SZU/szu-canghai-models/issues) 留下分组编号和截图。请先遮住照片中的人脸、车牌与个人信息。
 
-**[请我喝杯咖啡](SUPPORT.md)**　模型免费下载。赞赏自愿，感谢支持后续复刻。
+## 请我喝杯咖啡
+
+如果这座校园让你想起了一段在深大的日子，或者帮你做出了自己的作品，欢迎请我喝杯咖啡。模型免费下载，赞赏完全自愿。
+
+| 微信支付 | 支付宝 |
+| :---: | :---: |
+| ![微信支付收款码](support/wechat.png) | ![支付宝收款码](support/alipay.png) |
+| [打开微信原图](support/wechat.png) | [打开支付宝原图](support/alipay.png) |
+
+手机上可以点开原图保存，再用相应 App 的「扫一扫」从相册选择。请确认收款方和金额。[单独打开赞赏页](SUPPORT.md)
